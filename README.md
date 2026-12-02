@@ -60,3 +60,13 @@ No new license is granted by this documentation. Check the repository for existi
 ![Application preview](docs/browser.png)
 
 Initial application view, captured locally. QR generation and other interactions are not verified by this image.
+
+<!-- project-insights:begin -->
+## Project Insights
+
+![Repository analytics: language distribution and weekly commits](docs/project-insights/dashboard.svg)
+
+Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
+
+[View repository activity](https://github.com/burhanahmad878/qr-code-generator-html-css-js/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/qr-code-generator-html-css-js/actions/workflows/project-insights.yml)
+<!-- project-insights:end -->
