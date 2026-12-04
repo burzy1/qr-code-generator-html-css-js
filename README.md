@@ -70,3 +70,11 @@ Statistics are refreshed weekly using GitHub repository data and default-branch 
 
 [View repository activity](https://github.com/burzy1/qr-code-generator-html-css-js/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/qr-code-generator-html-css-js/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
+
+<!-- engineering-quality:begin -->
+## Engineering Quality
+
+[![Engineering Quality](https://github.com/burzy1/qr-code-generator-html-css-js/actions/workflows/engineering-quality.yml/badge.svg?branch=main)](https://github.com/burzy1/qr-code-generator-html-css-js/actions/workflows/engineering-quality.yml)
+
+JavaScript syntax validation only. Browser interaction, external QR service and end-to-end functionality are not verified. See [quality checks and limitations](docs/QUALITY.md). A green badge indicates the required CI checks passed, not production readiness.
+<!-- engineering-quality:end -->
