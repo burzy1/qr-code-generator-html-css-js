@@ -1,6 +1,6 @@
 # QR Code Generator
 
-Browser utility for requesting a QR image from a remote service.
+Browser-based QR code utility with text and URL input, validation and image previews powered by an external QR API.
 
 ![Language](https://img.shields.io/badge/Project-HTML%20%2F%20JavaScript-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
@@ -25,7 +25,7 @@ flowchart TD
 Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
 
 ```powershell
-git clone https://github.com/burhanahmad878/qr-code-generator-html-css-js.git
+git clone https://github.com/burzy1/qr-code-generator-html-css-js.git
 cd qr-code-generator-html-css-js
 python -m http.server 8000
 ```
@@ -48,7 +48,7 @@ The input is sent to api.qrserver.com. Do not enter confidential data. Input is 
 
 ## Author
 
-[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+[Burhan Ahmad](https://github.com/burzy1) — Software Engineering student.
 
 ## License
 
@@ -68,5 +68,5 @@ Initial application view, captured locally. QR generation and other interactions
 
 Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
 
-[View repository activity](https://github.com/burhanahmad878/qr-code-generator-html-css-js/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/qr-code-generator-html-css-js/actions/workflows/project-insights.yml)
+[View repository activity](https://github.com/burzy1/qr-code-generator-html-css-js/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/qr-code-generator-html-css-js/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
